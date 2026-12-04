@@ -1,4 +1,4 @@
-FROM ghcr.io/joshgordon/immutable-os/bao-agent:latest
+FROM ghcr.io/joshgordon/immutable-os/bao-agent:latest@sha256:2e256d4e43b9203ef8df503b4a6c1e1f9a50044d7c055fb8e150887f0d0dd7a7
 
 # DNS-specific bao templates and agent config drop-in
 COPY bao/ /etc/bao/
