@@ -1,4 +1,4 @@
-FROM quay.io/almalinuxorg/almalinux-bootc:10@sha256:e6253b65bbafc61decbde573cc1b78927e2f235d3d54833b8016912007eaaee2
+FROM quay.io/almalinuxorg/almalinux-bootc:10@sha256:643f3286bb9e23fd83f9919314ef6adf3f004756397513adb2e17987b3e4265a
 
 # NVIDIA 580xx driver from RPM Fusion. This is the last branch that supports
 # Pascal cards like the Quadro P600, and it has to be compiled for the kernel.
