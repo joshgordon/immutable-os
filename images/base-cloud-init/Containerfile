@@ -1,4 +1,4 @@
-FROM quay.io/almalinuxorg/almalinux-bootc:10@sha256:643f3286bb9e23fd83f9919314ef6adf3f004756397513adb2e17987b3e4265a
+FROM quay.io/almalinuxorg/almalinux-bootc:10@sha256:1006130a05d9cee08e07d25bebeacdd708d1f94281f09f7a1211436fe520cfcf
 
 RUN dnf install -y \
         cloud-init cloud-utils-growpart \
